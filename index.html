@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="nav">
+        <div class="searchBar">
+            <img src="img/hamburger.svg" class="hamburger invert" alt="" srcset="">
+            <img src="img/logo.svg" class="invert logo" alt="">
+            <div class="home-circle">
+
+                <img src="img/home.svg" class="invert home" alt="">
+            </div>
+            <img src="img/searchIcon.svg" class="invert search-media" alt="" srcset="">
+            <div class="input-section" tabindex="0">
+                <img src="img/searchIcon.svg" class="invert search" alt="" srcset="">
+                <input type="text" placeholder="What do you want to play?">
+            </div>
+        </div>
+        <div class="button-pannel">
+            <a href="">Premium</a>
+            <a href="">Support</a>
+            <a href="">Download</a>
+            <div class="line"></div>
+            <button><img src="img/download.svg" alt="" srcset="" class=" download">
+                <div class="download-txt">Install App</div>
+            </button>
+            <button class="signup">Sign up</button>
+            <button class="login">Log in</button>
+        </div>
+    </div>
+    <div class="main">
+        <div class="left">
+            <div class="library">
+                <div class="yourLib">Your library</div>
+                <img src="img/plus.svg" class="invert" alt="" srcset="">
+            </div>
+            <div class="songLists">
+                <ul>
+
+                </ul>
+            </div>
+            <div class="lib-footer">
+                <a href="">Legal</a>
+                <a href="">Safety & Privacy Center</a>
+                <a href="">Privacy Policy</a>
+                <a href="">Cookie Settings</a>
+                <a href="">About Ads</a>
+                <a href="">Accessibility</a>
+                <a href="">Cookies</a>
+            </div>
+        </div>
+        <div class="right">
+            <h1>Spotify Playlists</h1>
+            <div class="cards">
+                
+            </div>
+
+            <div class="right-footer">
+                <a href="" class="bg-white">Company</a>
+                <a href="" class="bg-white">Communities</a>
+                <a href="" class="bg-white">Useful links</a>
+                <a href="" class="bg-white">Spotify Plans</a>
+                <a href="">About Us</a>
+                <a href="">For artists</a>
+                <a href="">Support</a>
+                <a href="">Premium Individual</a>
+                <a href="">Jobs</a>
+                <a href="">Developers</a>
+                <a href="">Free Mobile App</a>
+                <a href="">Premium Family</a>
+                <a href="">For the Record</a>
+                <a href="">Advertising</a>
+                <a href="">Popular by country</a>
+                <a href="">Premium Student</a>
+            </div>
+
+            <div class="playbar">
+                <div class="seekbar">
+                    <div class="circle"></div>
+                </div>
+                <div class="about-song">
+                    <div class="songInfo"></div>
+                    <div class="playSongs">
+                        <img id="prev" src="img/left.svg" alt="" srcset="">
+                        <img id="play" src="img/playbutton.svg" alt="" srcset="">
+                        <img id="next" src="img/right.svg" alt="" srcset="">
+                    </div>
+                    <div class="timevol">
+                        <div class="songDuration"></div>
+                        <div class="volume">
+                            <img width=25 src="img/volume.svg" class="volumeSvg" alt="" srcset="">
+                            <input type="range" name="volume">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
